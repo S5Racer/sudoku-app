@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SudokuApp</string>
+    <string name="intro_main_text">SUDOKU!</string>
+</resources>
